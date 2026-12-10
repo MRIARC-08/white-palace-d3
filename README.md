@@ -1,6 +1,7 @@
 # White Palace Marriage Hall, Mau - Demo 3, warm modern
 
-Live: https://white-palace-warm.netlify.app
+Live: https://mriarc-08.github.io/white-palace-d3/
+Older Netlify mirror, badge in the corner: https://white-palace-warm.netlify.app
 
 One page, one file (index.html), no build step. Open index.html in any browser at 390px wide.
 
